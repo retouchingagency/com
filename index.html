@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beauty Retouch — course by Anastasia</title>
+<meta name="description" content="Online professional beauty retouching course: master retouching in 1.5 months and make your service sales take off.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Unbounded:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#04050c; --night:#080b24; --navy:#101a6b; --cobalt:#3346f0; --ice:#8fb0ff;
+  --silver:#c9d1e6; --mist:#8d97b5; --line:rgba(190,205,255,.16);
+  --sec:3.5rem;
+  --display:'Unbounded','Montserrat',system-ui,sans-serif; --body:'Montserrat',system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--ink);color:var(--silver);font:400 1.05rem/1.65 var(--body);overflow-x:hidden;
+  background-image:radial-gradient(60rem 40rem at 85% -10%,rgba(51,70,240,.35),transparent 60%),radial-gradient(50rem 40rem at -10% 40%,rgba(16,26,107,.55),transparent 60%)}
+a{color:inherit}
+.wrap{max-width:68rem;margin:0 auto;padding:0 1.25rem}
+section{padding:calc(var(--sec)/2) 0}
+#for .two{gap:var(--sec)}
+h1,h2,h3{font-family:var(--display);font-weight:700;line-height:1.15;letter-spacing:-.01em}
+h2{font-size:clamp(1.6rem,4.2vw,2.5rem);margin-bottom:1.25rem;max-width:22ch}
+.chrome{background:linear-gradient(100deg,#7f8aa8 0%,#f4f7ff 18%,#8fb0ff 34%,#dfe5f5 50%,#5f6f9f 66%,#ffffff 82%,#98a4c4 100%);
+  background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;
+  animation:sheen 7s ease-in-out infinite alternate}
+@keyframes sheen{to{background-position:100% 0}}
+
+/* hero */
+.hero{display:flex;align-items:center;padding:5rem 0 calc(var(--sec)/2);position:relative}
+.hero h1{font-size:clamp(2.2rem,6.2vw,4.7rem);max-width:12ch;margin-bottom:1.5rem}
+.hero p.lead{font-size:clamp(1.1rem,2.2vw,1.4rem);max-width:34rem;color:#e6ebfa}
+.hero .sub{margin-top:.75rem;color:var(--mist)}
+.btns{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:2.2rem}
+.btn{display:inline-block;padding:.95rem 1.6rem;border-radius:999px;font-weight:700;text-decoration:none;border:1px solid var(--line);transition:transform .2s,box-shadow .2s}
+.btn.main{background:linear-gradient(120deg,#2a3bdc,#5a74ff 45%,#2a3bdc);background-size:200% 100%;color:#fff;border-color:transparent;box-shadow:0 0 2.2rem rgba(51,70,240,.55)}
+.btn.main:hover{background-position:100% 0;transform:translateY(-2px)}
+.btn.ghost:hover{border-color:var(--ice);transform:translateY(-2px)}
+.stat{margin-top:1.6rem;display:flex;flex-wrap:wrap;gap:2.5rem}
+.stat b{display:block;font:700 1.9rem var(--display);color:#fff}
+.stat span{font-size:.9rem;color:var(--mist)}
+
+/* panels */
+.panel{border:1px solid var(--line);border-radius:1.25rem;background:linear-gradient(160deg,rgba(24,36,120,.35),rgba(6,8,24,.7));padding:1.6rem}
+.two{display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fit,minmax(17rem,1fr))}
+.who{list-style:none;padding:0;display:grid;gap:.7rem}
+.who li{padding:.85rem 1.1rem;border-left:2px solid var(--cobalt);background:rgba(51,70,240,.08);border-radius:0 .8rem .8rem 0}
+.learn{list-style:none;padding:0;display:grid;gap:1rem;max-width:46rem}
+.learn li{padding-left:1.8rem;position:relative}
+.learn li::before{content:"";position:absolute;left:0;top:.65em;width:.7rem;height:.7rem;border-radius:50%;background:radial-gradient(circle at 30% 30%,#fff,var(--ice) 45%,var(--cobalt))}
+.learn b{color:#fff}
+
+/* modules */
+.mods{display:grid;gap:.8rem}
+details{border:1px solid var(--line);border-radius:1rem;background:rgba(10,14,48,.6);transition:border-color .2s}
+details[open]{border-color:rgba(143,176,255,.55);box-shadow:0 0 2rem rgba(51,70,240,.18)}
+summary{cursor:pointer;list-style:none;padding:1.1rem 1.3rem;font:500 1rem var(--display);display:flex;justify-content:space-between;gap:1rem;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.5rem;color:var(--ice);transition:transform .25s}
+details[open] summary::after{transform:rotate(45deg)}
+.mbody{padding:0 1.3rem 1.3rem;display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr))}
+.mbody h4{font-size:.85rem;color:var(--ice);margin-bottom:.4rem;font-weight:700}
+.mbody ul{padding-left:1.1rem}.mbody li{margin:.25rem 0}
+.bonus{color:#ffd98a}
+
+/* results */
+.case{display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fit,minmax(17rem,1fr));align-items:stretch}
+.money{background:linear-gradient(150deg,#1b2cc9,#0a0f40 70%);border-radius:1.25rem;padding:1.8rem;border:1px solid rgba(143,176,255,.35)}
+.money small{color:var(--silver)}
+.money .sum{display:block;font:700 clamp(2rem,6vw,3rem) var(--display);color:#fff;margin:.4rem 0}
+.ab h3{font-size:1.3rem;margin-bottom:.8rem}
+.ab ul{padding-left:1.1rem}.ab li{margin:.4rem 0}
+.students{display:grid;gap:1rem;grid-template-columns:repeat(auto-fill,minmax(15rem,1fr));margin-top:2.5rem}
+.students figure{border:1px solid var(--line);border-radius:1rem;overflow:hidden;background:rgba(10,14,48,.6)}
+.students img{width:100%;display:block}
+.students figcaption{padding:.9rem 1rem}
+.students .num{font:700 1.4rem var(--display);color:#fff}
+
+/* tariffs */
+.tariffs{display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fit,minmax(17rem,1fr))}
+.tariff{position:relative;border-radius:1.4rem;padding:1.8rem;background:linear-gradient(170deg,#0d1346,#05060f);display:flex;flex-direction:column;gap:1rem}
+.tariff::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1px;
+  background:linear-gradient(120deg,#5f6f9f,#f4f7ff,#3346f0,#c9d1e6,#5f6f9f);background-size:300% 300%;animation:edge 9s linear infinite;
+  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
+@keyframes edge{to{background-position:300% 300%}}
+.tariff.vip{box-shadow:0 0 3.5rem rgba(51,70,240,.35)}
+.tariff h3{font-size:1.25rem}
+.tariff ul{list-style:none;padding:0;font-size:.95rem;display:grid;gap:.45rem;flex:1}
+.tariff li::before{content:"✓ ";color:var(--ice)}
+.tariff li.no{color:#5d6584;text-decoration:line-through}.tariff li.no::before{content:"– ";color:#5d6584}
+.price{font:700 1.9rem var(--display);color:#fff}
+.price s{display:block;font:500 .9rem var(--body);color:var(--mist)}
+.price small{font:500 .85rem var(--body);color:var(--silver)}
+.note{margin-top:1.2rem}
+.pay{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.2rem}
+.pay span{padding:.6rem 1.1rem;border:1px solid var(--line);border-radius:999px}
+
+/* cta */
+.cta{text-align:center}
+.cta h2{margin-inline:auto;max-width:20ch}
+.cta .btns{justify-content:center}
+.q{list-style:none;padding:0;margin:0 auto 1.5rem;color:var(--mist)}
+footer{padding:1.5rem 0 2rem;text-align:center;color:var(--mist);font-size:.9rem;border-top:1px solid var(--line)}
+
+/* hero layout + macbook */
+.hero-grid{display:grid;gap:3rem;align-items:center;grid-template-columns:1.05fr 1fr}
+.laptop{position:relative;transform:rotate(-3deg) perspective(1200px) rotateY(-8deg);filter:drop-shadow(0 2.5rem 3rem rgba(0,0,0,.6))}
+.laptop::before{content:"";position:absolute;inset:-18% -12%;background:radial-gradient(closest-side,rgba(51,70,240,.55),transparent 70%);z-index:-1}
+.lid{padding:.7rem .7rem .85rem;border-radius:1.1rem 1.1rem .4rem .4rem;background:linear-gradient(145deg,#eef1fa,#8b95b3 40%,#d9deee 60%,#6f7a9c);box-shadow:inset 0 0 0 1px rgba(255,255,255,.5)}
+.screen{position:relative;aspect-ratio:16/10;border-radius:.5rem;overflow:hidden;background:#000;border:2px solid #05060c}
+.screen img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.screen::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 35%,rgba(255,255,255,.22) 48%,transparent 60%);background-size:250% 100%;animation:glare 6s ease-in-out infinite alternate}
+@keyframes glare{from{background-position:120% 0}to{background-position:-20% 0}}
+.screen i{position:absolute;top:0;left:50%;transform:translateX(-50%);width:16%;height:4%;background:#05060c;border-radius:0 0 .4rem .4rem;z-index:2}
+.base{height:.95rem;width:112%;margin-left:-6%;border-radius:.2rem .2rem 1.4rem 1.4rem;background:linear-gradient(#c9d1e6,#7d88a8 70%,#4b5575);position:relative}
+.base::after{content:"";position:absolute;left:50%;top:0;transform:translateX(-50%);width:16%;height:.35rem;background:#5d6788;border-radius:0 0 .5rem .5rem}
+/* gallery */
+.gallery{display:flex;gap:1rem;overflow-x:auto;scroll-snap-type:x mandatory;padding:.5rem max(1.25rem,calc((100vw - 68rem)/2 + 1.25rem)) 1rem;scroll-padding-inline:1.25rem;scrollbar-width:thin;scrollbar-color:#3346f0 transparent;-webkit-overflow-scrolling:touch}
+.gallery .slide{flex:0 0 min(86vw,30rem);scroll-snap-align:start;padding:0;border:1px solid var(--line);border-radius:1.1rem;overflow:hidden;background:#0a0e30;cursor:zoom-in;transition:border-color .2s,box-shadow .2s}
+.gallery .slide:hover{border-color:rgba(143,176,255,.6);box-shadow:0 0 2.5rem rgba(51,70,240,.3)}
+.gallery img{width:100%;display:block}
+.gal-foot{display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.gal-nav{display:flex;gap:.5rem}
+.gal-nav button{width:2.8rem;height:2.8rem;border-radius:50%;border:1px solid var(--line);background:rgba(51,70,240,.15);color:#fff;font-size:1.5rem;line-height:1;cursor:pointer}
+.gal-nav button:hover{border-color:var(--ice)}
+.cap{margin:0;color:var(--mist);font-size:.95rem}
+dialog{border:0;background:transparent;max-width:min(94vw,34rem);max-height:94vh;padding:0}
+dialog::backdrop{background:rgba(2,3,10,.9)}
+dialog img{width:100%;max-height:92vh;object-fit:contain;border-radius:.8rem;display:block}
+@media (max-width:860px){.hero{overflow:hidden;align-items:flex-start;padding-top:5rem}.hero-grid{grid-template-columns:1fr;position:relative}
+.laptop{position:absolute;top:-.5rem;right:-26%;width:96%;opacity:.45;z-index:0;transform:rotate(-6deg) perspective(1200px) rotateY(-10deg)}
+.hero-text{position:relative;z-index:1}.hero h1{filter:drop-shadow(0 0 .7rem rgba(4,5,12,.95))}.hero p.lead{text-shadow:0 0 .8rem #04050c}}
+
+/* case */
+.casebox{display:grid;gap:2rem;grid-template-columns:1.1fr .9fr;align-items:center;border-radius:1.6rem;padding:2.2rem 2.2rem 0;margin-top:5.5rem;background:linear-gradient(150deg,#1b2cc9,#0a0f40 78%);border:1px solid rgba(143,176,255,.35)}
+.casetext{padding-bottom:2.2rem;align-self:center}
+.casetext .tag{font:700 clamp(1.6rem,5vw,2.6rem) var(--display);color:#fff;display:block}
+.casetext .sum{display:block;font:700 clamp(2rem,6vw,3.2rem) var(--display);color:#fff;margin:.6rem 0}
+.casetext p{margin:.4rem 0;color:#dfe5f8}.casetext .who2{margin-top:1.4rem;color:var(--silver);font-size:.95rem}
+.author{position:relative;justify-self:center;width:min(100%,19rem);align-self:end;margin-top:-5rem}
+.author{isolation:isolate}
+.author::before{content:"";position:absolute;inset:-6% -18% 0;z-index:-2;background:radial-gradient(closest-side,rgba(190,210,255,.55),rgba(60,80,240,.28) 55%,transparent 78%);filter:blur(10px)}
+.mirror{position:absolute;left:0;top:0;width:100%;z-index:-1;pointer-events:none;transform:translateX(-26%) scaleX(-1) scale(1.04);transform-origin:50% 100%;opacity:.3;
+  filter:brightness(0) invert(1) blur(3px);-webkit-mask-image:linear-gradient(#000 40%,transparent 95%);mask-image:linear-gradient(#000 40%,transparent 95%)}
+.sticker{position:relative;width:100%;display:block;filter:drop-shadow(0 .5rem 1.2rem rgba(0,0,0,.5)) drop-shadow(0 0 1.8rem rgba(51,70,240,.55))}
+.bank{position:absolute;left:-16%;bottom:1rem;width:84%;border-radius:1rem;box-shadow:0 1.4rem 2.6rem rgba(0,0,0,.6);border:1px solid rgba(255,255,255,.25)}
+@media (max-width:760px){.casebox{grid-template-columns:1fr;padding:1.5rem}.casetext{padding-bottom:0}.author{order:-1;align-self:center}.bank{left:-6%}.sticker{-webkit-mask-image:linear-gradient(#000 82%,transparent);mask-image:linear-gradient(#000 82%,transparent)}}
+/* students */
+.gallery .stu{flex:0 0 min(78vw,21rem);margin:0;display:flex;flex-direction:column;cursor:default}
+.stu .frame{position:relative;aspect-ratio:4/5;cursor:zoom-in;background:#0a0e30}
+.stu .frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 50%;transition:opacity .35s}
+.stu .b{opacity:0}.stu.show-b .b{opacity:1}.stu.show-b .a{opacity:0}
+.tg,.lbtg{display:flex;gap:.5rem;justify-content:center;padding:.8rem}
+.tg button,.lbtg button{flex:1;max-width:8rem;padding:.55rem 1rem;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--silver);font:700 .9rem var(--body);cursor:pointer}
+.tg button.on,.lbtg button.on{background:linear-gradient(120deg,#2a3bdc,#5a74ff);color:#fff;border-color:transparent}
+.lbtg{position:absolute;left:0;right:0;bottom:.5rem}
+dialog{overflow:visible}
+
+.casetext{min-width:0}
+.cslides{display:flex;gap:1.5rem;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;align-items:flex-start;-webkit-overflow-scrolling:touch}
+.cslides::-webkit-scrollbar{display:none}
+.cs{flex:0 0 100%;scroll-snap-align:start;min-width:0}
+.cs ul{padding-left:1.1rem;margin:.6rem 0}.cs li{margin:.45rem 0;color:#e6ebfa}
+.cs .tag{font-size:clamp(1.4rem,4vw,2rem)}
+.cs p{margin:.5rem 0}
+.casetext .hint{margin-top:1.2rem;font-size:.9rem;color:var(--ice)}
+.csnav{display:flex;justify-content:space-between;align-items:center;margin-top:1.3rem}
+.dots{display:flex;gap:.45rem}.dots i{height:.55rem;width:.55rem;border-radius:999px;background:rgba(255,255,255,.3);transition:width .25s,background .25s}.dots i.on{width:1.5rem;background:#fff}
+a:focus-visible,summary:focus-visible{outline:2px solid var(--ice);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+@media (max-width:600px){:root{--sec:2.5rem}}
+
+.lang{position:fixed;top:max(.9rem,env(safe-area-inset-top));right:1rem;z-index:30;padding:.45rem .9rem;border:1px solid var(--line);border-radius:999px;background:rgba(5,6,13,.72);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);color:#fff;font:700 .8rem var(--body);text-decoration:none}
+.lang:hover{border-color:var(--ice)}
+.tariffs.one{grid-template-columns:minmax(0,28rem);justify-content:center}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+    <h1 class="chrome">Beauty Retouch</h1>
+    <p class="lead">Master retouching in 1.5 months and watch your service sales take off.</p>
+    <p class="sub">Author’s course by Anastasia · @retouching.agency</p>
+    <div class="btns">
+      <a class="btn main" href="https://www.instagram.com/retouching.agency/" target="_blank" rel="noopener">Reserve your price</a>
+      <a class="btn ghost" href="#program">Course program</a>
+    </div>
+    <div class="stat">
+      <div><b>8</b><span>modules</span></div>
+      <div><b>1.5 mo.</b><span>of study</span></div>
+      <div><b>Online</b><span>lessons</span></div>
+    </div>
+    </div>
+    <div class="laptop" aria-hidden="true">
+      <div class="lid"><div class="screen"><i></i><img src="img/hero-screen.webp" alt=""></div></div>
+      <div class="base"></div>
+    </div>
+  </div>
+</header>
+
+<section id="for">
+  <div class="wrap two">
+    <div>
+      <h2>Who it’s for</h2>
+      <ul class="who">
+        <li>💄 beauty masters</li><li>📈 SMM specialists</li><li>🖥 graphic designers</li><li>📸 content creators</li>
+        <li>🤱 moms on maternity leave</li><li>🖌 creative people who want to realize themselves</li><li>📚 students searching for themselves</li>
+      </ul>
+    </div>
+    <div>
+      <h2>What you will learn</h2>
+      <ul class="learn">
+        <li>Master the retoucher profession from scratch and <b>work in any conditions, from anywhere in the world</b></li>
+        <li>Offer professional retouching services — <b>you can earn money from retouching</b></li>
+        <li>Understand how to make quality retouching so your <b>work looks professional and satisfies even the most demanding clients</b></li>
+        <li>Find out <b>where and by what methods to look for your first clients</b>, so you can get orders right after the course, using up-to-date search methods that I personally use</li>
+        <li>Learn professional retouching that helps <b>create a visual that sells and attract more clients</b> to your services</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="photos">
+  <div class="wrap"><h2>Some of the photos we will create during the course</h2></div>
+  <div class="gallery" id="gal">
+      <button type="button" class="slide" data-src="img/pair-1.webp"><img src="img/pair-1.webp" alt="Before and after retouching, work 1" loading="lazy"></button>
+      <button type="button" class="slide" data-src="img/pair-2.webp"><img src="img/pair-2.webp" alt="Before and after retouching, work 2" loading="lazy"></button>
+      <button type="button" class="slide" data-src="img/pair-3.webp"><img src="img/pair-3.webp" alt="Before and after retouching, work 3" loading="lazy"></button>
+      <button type="button" class="slide" data-src="img/pair-4.webp"><img src="img/pair-4.webp" alt="Before and after retouching, work 4" loading="lazy"></button>
+      <button type="button" class="slide" data-src="img/pair-5.webp"><img src="img/pair-5.webp" alt="Before and after retouching, work 5" loading="lazy"></button>
+      <button type="button" class="slide" data-src="img/pair-6.webp"><img src="img/pair-6.webp" alt="Before and after retouching, work 6" loading="lazy"></button>
+      <button type="button" class="slide" data-src="img/pair-7.webp"><img src="img/pair-7.webp" alt="Before and after retouching, work 7" loading="lazy"></button>
+      <button type="button" class="slide" data-src="img/pair-8.webp"><img src="img/pair-8.webp" alt="Before and after retouching, work 8" loading="lazy"></button>
+      <button type="button" class="slide" data-src="img/pair-9.webp"><img src="img/pair-9.webp" alt="Before and after retouching, work 9" loading="lazy"></button>
+  </div>
+  <div class="wrap gal-foot">
+    <p class="cap">Swipe sideways. Left — before, right — after. Tap a photo to enlarge.</p>
+    <div class="gal-nav"><button type="button" id="gp" aria-label="Previous">‹</button><button type="button" id="gn" aria-label="Next">›</button></div>
+  </div>
+</section>
+<dialog id="lb"><img alt=""><div class="lbtg" hidden><button type="button" data-v="b">Before</button><button type="button" data-v="a" class="on">After</button></div></dialog>
+
+<section id="program">
+  <div class="wrap">
+    <h2>Course program</h2>
+    <div class="mods">
+      <details open><summary>Module 1 · Getting started</summary><div class="mbody">
+        <div><h4>Topics</h4><ul><li>Main Photoshop settings</li><li>Masks and layers, overview of essential tools</li><li>“Opacity” and “Flow” — what’s the difference; adding actions and brushes; photo save formats</li></ul></div>
+        <div><h4>You will understand</h4><ul><li>How to set up Photoshop for comfortable work</li><li>The basics of working in Photoshop</li></ul></div></div></details>
+      <details><summary>Module 2 · First steps of retouching</summary><div class="mbody">
+        <div><h4>Topics</h4><ul><li>Reframing, liquify, basic photo cleanup</li><li>Working with color</li></ul></div>
+        <div><h4>You will learn to</h4><ul><li>Adjust the shape of facial features or body</li><li>Remove small skin flaws spot by spot</li><li>Remove redness and the parasitic yellow-green skin tint</li><li>Make a photo more vivid</li></ul></div></div></details>
+      <details><summary>Module 3 · Skin retouching and volume</summary><div class="mbody">
+        <div><h4>Topics</h4><ul><li>Creating your own actions (recording steps)</li><li>Dodge &amp; Burn technique</li><li>D&amp;B for the lazy</li><li>Frequency separation</li><li>Contour and highlights</li></ul></div>
+        <div><h4>You will learn to</h4><ul><li>Simplify and speed up the retouching process</li><li>Smooth skin without ruining its texture</li><li>Make a face expressive with light and shadow</li></ul></div></div></details>
+      <details><summary>Module 4 · Retouching facial features and makeup</summary><div class="mbody">
+        <div><h4>Topics</h4><ul><li>Pen tool: crisp lip and brow outlines</li><li>Drawing eyeliner</li><li>Working with eyes</li><li>Working with teeth</li></ul></div>
+        <div><h4>You will learn to</h4><ul><li>Remove redness and flaws around and inside lips and brows</li><li>Create makeup</li><li>Remove capillaries, change eye brightness and color</li><li>Improve the look of teeth</li></ul></div></div></details>
+      <details><summary>Module 5 · Final stages of retouching</summary><div class="mbody">
+        <div><h4>Topics</h4><ul><li>Skin texture and sharpness</li><li>Final color correction</li><li>Working with the background</li></ul><h4 class="bonus" style="margin-top:1rem">+ Bonus</h4><ul><li>Removing traces of anesthesia around the brows</li><li>Working with nails</li><li>Aging-skin retouching and natural retouching from A to Z</li><li>Video retouching on a phone</li></ul></div>
+        <div><h4>You will learn to</h4><ul><li>Add artificial texture where it’s missing</li><li>Make a photo vivid in one click</li><li>Blur and darken/lighten the background to hide flaws</li><li>Create a gradient that makes your photo and Instagram feed stand out</li></ul></div></div></details>
+      <details><summary>Module 6 · Artificial intelligence</summary><div class="mbody">
+        <div><h4>Topics</h4><ul><li>Background replacement</li><li>Clothing replacement</li><li>Hair correction</li><li>Removing and adding objects in a photo</li></ul></div>
+        <div><h4>You will do magic ✨</h4><ul><li>Create creative photos that get into recommendations</li><li>Automate certain retouching steps and edit twice as fast</li></ul></div></div></details>
+      <details><summary>Module 7 · Collages</summary><div class="mbody">
+        <div><h4>Topics</h4><ul><li>Collage from 2 portraits</li><li>Brow “before/after” collage</li><li>Lip “before/after” collage</li></ul></div>
+        <div><h4>You will learn to</h4><ul><li>Make collages you can offer to beauty masters — it noticeably raises the average check of a single order</li><li>Create neon lines, add objects to photos, make creative posts people want to save</li></ul></div></div></details>
+      <details><summary>Module 8 · Promotion</summary><div class="mbody">
+        <div><h4>Topics</h4><ul><li>How to package your profile properly</li><li>Pricing your services</li><li>Finding clients: where to find them and how to work with them</li><li>Motivation</li></ul></div>
+        <div><h4>You will find out</h4><ul><li>What a retoucher’s profile should look like to attract clients</li><li>What price to set to get fair pay</li><li>The methods that brought me regular clients</li><li>What helped me, and will help you, not to give up and keep going to results</li></ul></div></div></details>
+    </div>
+    <div class="panel note">
+      <h3 style="font-size:1.1rem;margin-bottom:.8rem">Additional bonuses</h3>
+      <ul class="learn" style="max-width:none">
+        <li>Certificate of completion</li>
+        <li>My own actions (recorded steps) and brushes to speed up your work</li>
+        <li>Hotkey cheat sheet</li>
+        <li>Photos for your portfolio</li>
+        <li>Private Telegram channel with PNG files (items for collages: lipstick, feather, pearl, etc.)</li>
+        <li>Checklist “Ways to receive payments from abroad”</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="format">
+  <div class="wrap">
+    <h2>How the course works</h2>
+    <div class="two">
+      <div class="panel">🚀 <b>Online lessons</b></div>
+      <div class="panel">👋 <b>Constant contact with me</b></div>
+      <div class="panel">🔥 <b>Bonuses</b></div>
+      <div class="panel">💬 <b>Chat with students</b></div>
+    </div>
+  </div>
+</section>
+
+<section id="results">
+  <div class="wrap"><h2 class="chrome">Student results</h2></div>
+  <div class="gallery" id="gal2">
+    <figure class="slide stu" data-before="img/stu-1-before.webp" data-after="img/stu-1-after.webp">
+      <div class="frame"><img class="b" src="img/stu-1-before.webp" alt="Before" loading="lazy"><img class="a" src="img/stu-1-after.webp" alt="After" loading="lazy"></div>
+      <div class="tg"><button type="button" data-v="b">Before</button><button type="button" data-v="a" class="on">After</button></div>
+    </figure>
+    <figure class="slide stu" data-before="img/stu-2-before.webp" data-after="img/stu-2-after.webp">
+      <div class="frame"><img class="b" src="img/stu-2-before.webp" alt="Before" loading="lazy"><img class="a" src="img/stu-2-after.webp" alt="After" loading="lazy"></div>
+      <div class="tg"><button type="button" data-v="b">Before</button><button type="button" data-v="a" class="on">After</button></div>
+    </figure>
+    <figure class="slide stu" data-before="img/stu-3-before.webp" data-after="img/stu-3-after.webp">
+      <div class="frame"><img class="b" src="img/stu-3-before.webp" alt="Before" loading="lazy"><img class="a" src="img/stu-3-after.webp" alt="After" loading="lazy"></div>
+      <div class="tg"><button type="button" data-v="b">Before</button><button type="button" data-v="a" class="on">After</button></div>
+    </figure>
+    <figure class="slide stu" data-before="img/stu-4-before.webp" data-after="img/stu-4-after.webp">
+      <div class="frame"><img class="b" src="img/stu-4-before.webp" alt="Before" loading="lazy"><img class="a" src="img/stu-4-after.webp" alt="After" loading="lazy"></div>
+      <div class="tg"><button type="button" data-v="b">Before</button><button type="button" data-v="a" class="on">After</button></div>
+    </figure>
+    <figure class="slide stu" data-before="img/stu-5-before.webp" data-after="img/stu-5-after.webp">
+      <div class="frame"><img class="b" src="img/stu-5-before.webp" alt="Before" loading="lazy"><img class="a" src="img/stu-5-after.webp" alt="After" loading="lazy"></div>
+      <div class="tg"><button type="button" data-v="b">Before</button><button type="button" data-v="a" class="on">After</button></div>
+    </figure>
+    <figure class="slide stu" data-before="img/stu-6-before.webp" data-after="img/stu-6-after.webp">
+      <div class="frame"><img class="b" src="img/stu-6-before.webp" alt="Before" loading="lazy"><img class="a" src="img/stu-6-after.webp" alt="After" loading="lazy"></div>
+      <div class="tg"><button type="button" data-v="b">Before</button><button type="button" data-v="a" class="on">After</button></div>
+    </figure>
+  </div>
+  <div class="wrap gal-foot">
+    <p class="cap">Swipe sideways. Tap a photo to expand it and compare before and after.</p>
+    <div class="gal-nav"><button type="button" id="gp2" aria-label="Previous">‹</button><button type="button" id="gn2" aria-label="Next">›</button></div>
+  </div>
+</section>
+
+<section id="tariffs">
+  <div class="wrap">
+    <h2>Individual plan</h2>
+    <div class="tariffs one">
+      <article class="tariff vip">
+        <h3 class="chrome">Individual</h3>
+        <ul>
+          <li>All 8 modules</li><li>Photos for your portfolio</li><li>Bonus materials</li><li>Access to lessons for 9 months</li>
+          <li>Homework review and a video review of every module</li><li>Personal chat with the course author</li>
+          <li>Recording of additional lessons on request</li><li>1 individual Q&amp;A call</li><li>Certificate of completion</li>
+        </ul>
+        <div class="price">$500 <small>· 1.5 months of study</small></div>
+      </article>
+    </div>
+    <div class="pay"><span>💯 Full payment</span><span>💸 Payment in 2 parts</span></div>
+  </div>
+</section>
+
+<section class="cta" id="join">
+  <div class="wrap">
+    <ul class="q"><li>Have questions?</li><li>Not sure the course is right for you?</li></ul>
+    <h2 class="chrome">Want to reserve your price and join?</h2>
+    <div class="btns"><a class="btn main" href="https://www.instagram.com/retouching.agency/" target="_blank" rel="noopener">Message me on Instagram @retouching.agency</a></div>
+  </div>
+</section>
+
+<footer>© Beauty Retouch · Anastasia, course author</footer>
+<script>
+
+const lb=document.getElementById("lb"),lbImg=lb.querySelector("img");
+const tgBox=lb.querySelector(".lbtg");let cur=null;
+document.querySelectorAll(".gallery button.slide").forEach(b=>b.addEventListener("click",()=>{cur=null;tgBox.hidden=true;lbImg.src=b.dataset.src;lb.showModal()}));
+function setV(fig,v){fig.classList.toggle("show-b",v==="b");fig.querySelectorAll(".tg button").forEach(x=>x.classList.toggle("on",x.dataset.v===v))}
+document.querySelectorAll(".stu").forEach(f=>{
+  f.querySelectorAll(".tg button").forEach(b=>b.addEventListener("click",()=>setV(f,b.dataset.v)));
+  f.querySelector(".frame").addEventListener("click",()=>{cur=f;const pair=!!f.dataset.before;const v=f.classList.contains("show-b")?"b":"a";
+    tgBox.hidden=!pair;tgBox.querySelectorAll("button").forEach(x=>x.classList.toggle("on",x.dataset.v===v));
+    lbImg.src=v==="b"?f.dataset.before:f.dataset.after;lb.showModal()});
+});
+tgBox.querySelectorAll("button").forEach(b=>b.addEventListener("click",e=>{e.stopPropagation();if(!cur)return;
+  lbImg.src=b.dataset.v==="b"?cur.dataset.before:cur.dataset.after;setV(cur,b.dataset.v);tgBox.querySelectorAll("button").forEach(x=>x.classList.toggle("on",x===b))}));
+lb.addEventListener("click",()=>lb.close());
+function nav(g,p,n){const el=document.getElementById(g),st=()=>el.querySelector(".slide").offsetWidth+16;
+document.getElementById(n).onclick=()=>el.scrollBy({left:st(),behavior:"smooth"});
+document.getElementById(p).onclick=()=>el.scrollBy({left:-st(),behavior:"smooth"});}
+nav("gal","gp","gn");nav("gal2","gp2","gn2");
+document.getElementById("gp").onclick=()=>gal.scrollBy({left:-step(),behavior:"smooth"});
+
+</script>
+</body>
+</html>
